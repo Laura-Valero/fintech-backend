@@ -1,0 +1,26 @@
+//donde se pueden crear diferentes request o peticiones http para hacer diferentes peticiones en el servidor 
+
+//petición para crear un usuario en nuestro servicio
+    //Peticiones se hacen con POST
+    //peticiones rest tienen que dan un método y un endpoint (Completo con el nombre del servidor y todo)
+
+//POST http://localhost:3000/api/auth/register
+//Content-Type: application/json      
+
+       
+//{
+  //"name": "Laura Valero",
+  //"email": "lauramariia08@gmail.com",
+  //"password": "Laura2108"
+//}           Objeto o contenido que voy a mandar de tipo JSON ya que ue lo que le dijo que se iba a mandar en el modifcante
+//Respuesta viene de un http, el error de 3 digitos 
+  //Si el error es de 5 dígitos es un error en el backend y en la implementación
+  //Error en el internal server error: Error en el servidor
+POST http://localhost:3000/api/auth/register
+Content-Type: application/json      
+     
+{
+  "name": "Laura Valero",
+  "email": "lauramariia08@gmail.com",
+  "password": "Laura2108"
+} 
